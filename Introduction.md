@@ -17,3 +17,5 @@ The project uses
 * Jasmine, Karma (Angular Testing)
 * MySQL + Sequalize ORM
 * ESLint and TSLint (Linting tools)
+
+[1] [WHO - 10 facts about malaria](http://www.who.int/features/factfiles/malaria/en/)
