@@ -1,4 +1,4 @@
-# StudentName
+# Mayank Lunayach
 
 ## Work Hours
 
@@ -14,11 +14,11 @@
 
 ## Short Bio
 
-TBD
+A sophomore at IIT Kanpur and an open source enthusiast.
 
 ## Profile Links
 
-[Gmail](mailto:email) | [My Blog](link) | [GitHub](https://github.com/UserName) | [LinkedIn](https://www.linkedin.com/in/StudentName) | GSoC 2018 Proposal Link? | GSoC 2018 Finalized Timeline Link?
+[Gmail](mailto:speedspeeder1@gmail.com) | [My Blog](mayankl.org) | [GitHub](https://github.com/lunayach) | [LinkedIn](https://www.linkedin.com/in/lunayach-mayank) | GSoC 2018 Proposal Link? | GSoC 2018 Finalized Timeline Link?
 
 ### Weekly Status Report for Week 1
 
