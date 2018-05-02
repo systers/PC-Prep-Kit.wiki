@@ -18,8 +18,7 @@ Sophomore (IIT Kanpur), Electrical Engineering. OpenSource Advocate, Contributor
 
 ## Profile Links
 
-[Gmail](mailto:speedspeeder1@gmail.com) | [My Blog](https://blog.mayankl.org) | [GitHub](https://github.com/lunayach) | [LinkedIn](https://www.linkedin.com/in/lunayach-mayank) | [GSoC 2018 Proposal Link](https://docs.google.com/document/d/1GKMRuDL6aQ2eCaghma97KlXvZ0hEtYKTmDUaQvTb-Vs/edit) | GSoC 2018 Finalized Timeline Link?
-[Propo
+[Gmail](mailto:speedspeeder1@gmail.com) | [My Blog](https://blog.mayankl.org) | [GitHub](https://github.com/lunayach) | [LinkedIn](https://www.linkedin.com/in/lunayach-mayank) | [GSoC 2018 Proposal Link](https://docs.google.com/document/d/1GKMRuDL6aQ2eCaghma97KlXvZ0hEtYKTmDUaQvTb-Vs/edit) | [GSoC 2018 Finalized Timeline Link]()
 ### Weekly Status Report for Week 1
 
 **What have you accomplished this week (list specific items accomplished)?**
