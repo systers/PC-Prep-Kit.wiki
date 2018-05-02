@@ -4,17 +4,17 @@
 
 | Days  | Hours (IST) | Meeting | Tool |
 | ----- | ----------- | ------- | ---- |
-| Monday  | 10:00 - 18:00  | Scrum (16:00GMT) | Slack |
+| Monday  | 10:00 - 18:00  | Scrum (16:00 GMT) | Slack |
 | Tuesday  | 10:00 - 18:00 | N/A | Slack |
-| Wednesday  | 10:00 - 18:00 | Scrum (16:00GMT) | Slack |
+| Wednesday  | 10:00 - 18:00 | Scrum (16:00 GMT) | Slack |
 | Thursday  | 10:00 - 18:00 | Team Meeting | Zoom, Slack |
-| Friday  | 10:00 - 18:00 | 1:1 MentorName (2 mentors per week), Scrum (16:00GMT) | Google Hangouts, Slack |
+| Friday  | 10:00 - 18:00 | 1:1 with 4 mentors (2 mentors per week), Scrum (16:00 GMT) | Google Hangouts, Slack |
 | Saturday  | 10:00 - 18:00 | ALL Teams Meeting | Hangouts |
 | Sunday  | 10:00 - 18:00 | N/A | Slack |
 
 ## Short Bio
 
-Sophomore (IIT Kanpur), Electrical Engineering. OpenSource advocate, contributor. Sports lover. Quizzing.
+Sophomore (IIT Kanpur), Electrical Engineering. OpenSource Advocate, Contributor. Sports Lover. Quizzing.
 
 ## Profile Links
 
