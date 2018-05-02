@@ -22,7 +22,7 @@ Sophomore (IIT Kanpur), Electrical Engineering. OpenSource Advocate, Contributor
 ### Weekly Status Report for Week 1
 
 **What have you accomplished this week (list specific items accomplished)?**
-1. Updated slack profile and the Wiki page.
+1. Updated Slack profile and the Wiki page.
 2. Attended Happy Hour (27th April)
 2. Had a 1:1 meeting with Shreyansh.
 3. Scheduled and had the first meeting (informal) with all the mentors (20 minutes).
