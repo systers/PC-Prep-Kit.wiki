@@ -4,13 +4,13 @@
 
 | Days  | Hours (IST) | Meeting | Tool |
 | ----- | ----------- | ------- | ---- |
-| Monday  | 10:00 - 18:00  | Scrum (16:00 GMT) | Slack |
-| Tuesday  | 10:00 - 18:00 | N/A | Slack |
-| Wednesday  | 10:00 - 18:00 | Scrum (16:00 GMT) | Slack |
-| Thursday  | 10:00 - 18:00 | Team Meeting | Zoom, Slack |
-| Friday  | 10:00 - 18:00 | 1:1 with 4 mentors (2 mentors per week), Scrum (16:00 GMT) | Google Hangouts, Slack |
-| Saturday  | 10:00 - 18:00 | ALL Teams Meeting | Hangouts |
-| Sunday  | 10:00 - 18:00 | N/A | Slack |
+| Monday  | 9:00 - 14:00  | Scrum (16:00 GMT) | Slack |
+| Tuesday  | 9:00 - 14:00 | N/A | Slack |
+| Wednesday  | 9:00 - 14:00 | Scrum (16:00 GMT) | Slack |
+| Thursday  | 9:00 - 14:00 | Team Meeting | Zoom, Slack |
+| Friday  | 9:00 - 14:00 | 1:1 with 4 mentors (2 mentors per week), Scrum (16:00 GMT) | Google Hangouts, Slack |
+| Saturday  | 9:00 - 14:00 | ALL Teams Meeting | Hangouts |
+| Sunday  | 10:00 - 20:00 | N/A | Slack |
 
 ## Short Bio
 
