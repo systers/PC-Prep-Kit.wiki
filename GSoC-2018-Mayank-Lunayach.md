@@ -5,7 +5,7 @@
 | Days  | Hours (IST) | Meeting | Tool |
 | ----- | ----------- | ------- | ---- |
 | Monday  | 9:00 - 14:00  | Scrum (9:30 pm) | Slack |
-| Tuesday  | 9:00 - 14:00 | N/A | Slack |
+| Tuesday  | 9:00 - 14:00 | N/A | N/A |
 | Wednesday  | 9:00 - 14:00 | 1:1 with Shreyans (bi-Weekly 10:00 pm), Scrum (9:30 pm) | Slack |
 | Thursday  | 9:00 - 14:00 | N/A | N/A |
 | Friday  | 9:00 - 14:00 | 1:1 with Rajath (bi-Weekly 8:00 pm),1:1 with Paavini (bi-Weekly 9:30 pm), Scrum (9:30pm) | Hangouts, Slack |
