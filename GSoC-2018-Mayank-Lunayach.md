@@ -14,7 +14,7 @@
 
 ## Short Bio
 
-Sophomore (IIT Kanpur), Electrical Engineering. OpenSource Advocate, Contributor. Sports Lover. Quizzing.
+Sophomore (IIT Kanpur). OpenSource Advocate, Contributor. Sports Lover. Quizzing. Cricket. Table Tennis.
 
 ## Profile Links
 
@@ -60,32 +60,42 @@ On time.
 ***
 ### Weekly Status Report for Week 2
 
-**What have you accomplished this week (list specific items accomplished)?**
-
-TBD
+1. Shared the blog link.
+2. Researched for Game Engines for making games.
+3. Researched a little for ChatBot part of the app.
+4. Had a 1:1 with Rajath.
+5. Attended Happy Hour.
+6. Attended one team building session.
+7. Had one pending PR merged.
+8. Had a project meeting on Saturday (Timeline finalized before the 1st evaluation period, almost.)
 
 **What issues or roadblocks have you encountered this week?**
 
-TBD
+No issues.
 
 **Have they been resolved, and if so, how?**
 
-TBD
+N/A
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-TBD
+N/A
 
 **Is further assistance necessary to resolve existing issues?**
 
-TBD
+N/A
 
 **What do you plan to accomplish next week?**
 
-TBD
+1. Finalize the timeline.
+2. 1:1 with Paavini.
+3. 1:1 with Buddhi.
+4. Searching open source images for two games.
+5. Learning Testing.
+6. Gaining more insight in ML part of the project.
 
 **How does your progress compare to your project schedule?**
 
-TBD
+On time.
 
 ***
