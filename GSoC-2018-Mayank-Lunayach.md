@@ -6,10 +6,10 @@
 | ----- | ----------- | ------- | ---- |
 | Monday  | 9:00 - 14:00  | Scrum (16:00 GMT) | Slack |
 | Tuesday  | 9:00 - 14:00 | N/A | Slack |
-| Wednesday  | 9:00 - 14:00 | Scrum (16:00 GMT) | Slack |
+| Wednesday  | 9:00 - 14:00 | 1:1 with Shreyans (bi-Weekly 10:00 pm), Scrum (16:00 GMT) | Slack |
 | Thursday  | 9:00 - 14:00 | Team Meeting | Zoom, Slack |
-| Friday  | 9:00 - 14:00 | 1:1 with 4 mentors (2 mentors per week), Scrum (16:00 GMT) | Google Hangouts, Slack |
-| Saturday  | 9:00 - 14:00 | ALL Teams Meeting | Hangouts |
+| Friday  | 9:00 - 14:00 | 1:1 with Rajath (bi-Weekly 8:00 pm),1:1 with Paavini (bi-Weekly 9:30 pm) Scrum (9:30 pm ) | Google Hangouts, Slack |
+| Saturday  | 9:00 - 14:00 |1:1 with Buddhi (bi-Weekly 1:15 pm), ALL Teams Meeting (1:30-2:30 pm) | Hangouts |
 | Sunday  | 10:00 - 20:00 | N/A | Slack |
 
 ## Short Bio
