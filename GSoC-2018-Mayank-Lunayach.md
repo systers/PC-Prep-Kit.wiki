@@ -131,7 +131,7 @@ N/A
 2. Initiate the 1st game making.
 3. 1:1 with Shreyans.
 4. 1:1 with Rajath.
-5. Write the second blog of my GSoC jorney.
+5. Write the second blog of my GSoC journey.
 
 
 
