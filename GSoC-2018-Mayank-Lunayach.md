@@ -99,3 +99,43 @@ N/A
 On time.
 
 ***
+### Weekly Status Report for Week 3
+
+1. Learnt Unit Testing.
+2. Had 1:1 with Paavini and Buddhi.
+3. Had a project meeting to discuss the timeline.
+4. Continued research on ML part.
+5. Attended Happy Hour.
+6. Attended one team building session.
+
+
+**What issues or roadblocks have you encountered this week?**
+
+No issues.
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Finish Upgradation and fix the relevant GitHub issue.
+2. Initiate the 1st game making.
+3. 1:1 with Shreyans.
+4. 1:1 with Rajath.
+
+
+
+**How does your progress compare to your project schedule?**
+
+On time.
+
+***
