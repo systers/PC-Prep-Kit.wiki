@@ -18,7 +18,7 @@ Sophomore (IIT Kanpur). OpenSource Advocate, Contributor. Sports Lover. Quizzing
 
 ## Profile Links
 
-[Gmail](mailto:speedspeeder1@gmail.com) | [My Blog](https://blog.mayankl.org) | [GitHub](https://github.com/lunayach) | [LinkedIn](https://www.linkedin.com/in/lunayach-mayank) | [GSoC 2018 Proposal Link](https://docs.google.com/document/d/1GKMRuDL6aQ2eCaghma97KlXvZ0hEtYKTmDUaQvTb-Vs/edit) | [GSoC 2018 Finalized Timeline Link]()
+[Gmail](mailto:speedspeeder1@gmail.com) | [My Blog](https://blog.mayankl.org) | [GitHub](https://github.com/lunayach) | [LinkedIn](https://www.linkedin.com/in/lunayach-mayank) | [GSoC 2018 Proposal Link](https://docs.google.com/document/d/1GKMRuDL6aQ2eCaghma97KlXvZ0hEtYKTmDUaQvTb-Vs/edit) | [GSoC 2018 Finalized Timeline Link](https://docs.google.com/document/d/15ydeU9iXLOkOhYrXK2f1sQcR07LUjb1EonIyJXjbQxM/edit?usp=sharing)
 ### Weekly Status Report for Week 1
 
 **What have you accomplished this week (list specific items accomplished)?**
@@ -92,7 +92,7 @@ N/A
 3. 1:1 with Buddhi.
 4. Searching open source images for two games.
 5. Learning Testing.
-6. Gaining more insight in ML part of the project.
+6. Gaining more insight into ML part of the project.
 
 **How does your progress compare to your project schedule?**
 
@@ -107,6 +107,7 @@ On time.
 4. Continued research on ML part.
 5. Attended Happy Hour.
 6. Attended one team building session.
+
 
 
 **What issues or roadblocks have you encountered this week?**
@@ -128,10 +129,10 @@ N/A
 **What do you plan to accomplish next week?**
 
 1. Finish Upgradation and fix the relevant GitHub issue.
-2. Initiate the 1st game making.
+2. Initiate the making of the 1st game.
 3. 1:1 with Shreyans.
 4. 1:1 with Rajath.
-5. Write the second blog of my GSoC journey.
+5. Write the first blog of my GSoC journey.
 
 
 
@@ -140,3 +141,44 @@ N/A
 On time.
 
 ***
+***
+### Weekly Status Report for Week 4
+
+1. Upgraded the Angular and node versions of our project.
+2. Had 1:1 with Rajath and Shreyans.
+3. Had a project meeting where we finalised the timeline.
+4. Attended GSoC Happy Hour
+
+
+
+**What issues or roadblocks have you encountered this week?**
+
+1. New deprecations that came with the newly upgraded versions. A bit time got consumed in sorting these issues.
+
+**Have they been resolved, and if so, how?**
+
+No, few minor issues still there.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+Yes, few minor issues are there. Currently trying to debug them.
+
+**Is further assistance necessary to resolve existing issues?**
+
+Yes, mentors are already assisting me in solving issues on the slack channel. That is very welcoming.
+
+**What do you plan to accomplish next week?**
+
+1. Publish 1st blog of coding period.
+2. Have the game "Stop the breed" game implemented.
+3. Have its tests written.
+4. Have 1:1 with Paavini and Buddhi.
+5. Attend GSoC Happy Hour.
+6. Attend Project meeting.
+
+
+
+
+**How does your progress compare to your project schedule?**
+
+On time.
