@@ -182,3 +182,45 @@ Yes, mentors are already assisting me in solving issues on the slack channel. Th
 **How does your progress compare to your project schedule?**
 
 On time.
+***
+### Weekly Status Report for Week 5
+
+1. Fixed the issue that resulted after the upgradation and sent the PR.
+2. Had 1:1 with Paavini.
+3. Implemented the "StopTheBreed" game and sent the PR.
+4. Updated 1:1 meeting with mentors' document.
+
+
+
+**What issues or roadblocks have you encountered this week?**
+
+1. An issue with setting Http Headers in new upgraded Angular. The error was a bit weird one, and I misunderstood it to be of Backend. This, resulted in me spending a lot of time debugging it.
+
+**Have they been resolved, and if so, how?**
+
+Yes, it got resolved. I was earlier mutating Http Headers while requesting from API. Now this is not the case.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No, not currently.
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Integrate the backend with "Stop the Breed" game and also write it's tests.
+2. Implement the "Stride Against Malaria" game.
+3. Attend project team meeting.
+4. Have 1:1 with Buddhi, Shreyans and Rajath.
+4. Attending GSoC happy hour.
+
+
+
+
+
+
+**How does your progress compare to your project schedule?**
+
+On time.
