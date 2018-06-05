@@ -224,3 +224,52 @@ N/A
 **How does your progress compare to your project schedule?**
 
 On time.
+***
+### Weekly Status Report for Week 6
+
+1. Made sure that all the previously written tests are passing and did correction in spec files to make sure that.
+2. Completed Stop-The-Breed game.
+3. Finished the UI code part of "Stride-Against-Malaria", so that I could show demo to mentors.
+4. Had 1:1 with Rajath and Shreyans.
+5. Attended All team meeting.
+6. Published blog for Week 2 of coding period.
+
+
+
+**What issues or roadblocks have you encountered this week?**
+
+1. A major issue was with passing the Karma tests and then integrating Travis CLI with it.
+
+**Have they been resolved, and if so, how?**
+
+Yes, they got resolved. First of all, karma tests were failing because of leakage in some subscriptions in spec files. I resolved them by mocking it properly. I had no prior experience with Travis CLI, so just took a bit time in setting it up.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No, not currently.
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Finish both the games as per suggestions in the weekly team meeting.
+2. Have the profile updation component ready.
+3. Have the change in UI of the app as per Peace Corps guidelines.
+4. Have UI changes in top and side navbar.
+5. Have the Performace display component ready.
+6. Have an improved registration experience.
+7. Have 1:1 with Paavini and Buddhi.
+8. Publish blog for Week 3.
+9. Attend GSoC happy hour.
+10. Attend all team meeting.
+
+
+
+
+
+
+**How does your progress compare to your project schedule?**
+
+On time.
