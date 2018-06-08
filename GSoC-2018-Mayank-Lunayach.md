@@ -273,3 +273,43 @@ N/A
 **How does your progress compare to your project schedule?**
 
 On time.
+***
+### Weekly Status Report for Week 7
+
+1. Made changes in "Stop-The-Breed" game as discussed in Weekly meeting and then later in PR reviews.
+2. Made changes in "Stride-Against-Malaria" game as discussed in the weekly meeting.
+3. Completed the User Profile update component and pushed the PR.
+4. Made some changes as per new Peace Corps guidelines.
+5. Enhancements in top/side navbar.
+6. Performance display component.
+
+
+
+
+**What issues or roadblocks have you encountered this week?**
+
+1. Felt the timeline a bit stiff.
+2. It was becoming difficult to work in many parallel branches due to unmerged PRs.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+1. Would work on my efficiency.
+2. Would remind my mentors to review/merge pending PRs.
+
+**Is further assistance necessary to resolve existing issues?**
+
+
+
+**What do you plan to accomplish next week?**
+
+1. Improving Registration component.
+2. Code Cleanup and preparation of the demo.
+3. Giving user badges, certificates.
+4. Security enhancements.
+
+
+
+
+
+**How does your progress compare to your project schedule?**
+
+On time(nearly)
