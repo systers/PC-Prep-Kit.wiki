@@ -313,3 +313,29 @@ On time.
 **How does your progress compare to your project schedule?**
 
 On time(nearly)
+***
+### Weekly Status Report for Week 8
+1. Attended weekly meeting.
+2. As per suggestions in the weekly meeting, improved "Stop the Breed, game" algorithm.
+3. Made changes in Profile Update component.
+4. Pushed PR for Performance Display and UI improvements.
+5. Addressed reviews raised in PRs
+6. Completed "Improving Registration" task.
+7. Completed "Giving User badges" task.
+
+
+**What issues or roadblocks have you encountered this week?**
+No issues
+
+**What do you plan to accomplish next week?**
+
+1. Completing "Certificates" task.
+2. Completing "Security Enhancements" task.
+3. Initiating "ChatBot" Upgradation part.
+4. Upgrading the unlocked stage game to "Moskito Asasinato".
+
+
+
+**How does your progress compare to your project schedule?**
+
+On time(nearly)
