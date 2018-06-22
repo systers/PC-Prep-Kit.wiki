@@ -344,17 +344,24 @@ No issues
 On time(nearly)
 ***
 ### Weekly Status Report for Week 9
+
 1. Attended weekly meeting.
 2. As per suggestions, improved the Registration component.
 3. Completed the Certificate component, Security Enhancements, and Badge functionality. (Pushed their PR)
 4. Addressed the reviews in the previous PR.
 6. Initial code for moskito-asasinato.
 7. Worked for "Navigation to other parts in ChatBot".
+
 **What issues or roadblocks have you encountered this week?**
+
 No issues
+
 **What do you plan to accomplish next week?**
+
 1. Completing "Moskito Asaninato" task.
 2. Have some results ready after training ChatBot part.
 3. Starting with LeaderBoard.
+
 **How does your progress compare to your project schedule?**
+
 On time(nearly)
