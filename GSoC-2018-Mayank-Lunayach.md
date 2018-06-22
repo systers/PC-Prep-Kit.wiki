@@ -348,7 +348,6 @@ On time(nearly)
 2. As per suggestions, improved the Registration component.
 3. Completed the Certificate component, Security Enhancements, and Badge functionality. (Pushed their PR)
 4. Addressed the reviews in the previous PR.
-5. Addressed reviews raised in the PRs.
 6. Initial code for moskito-asasinato.
 7. Worked for "Navigation to other parts in ChatBot".
 
