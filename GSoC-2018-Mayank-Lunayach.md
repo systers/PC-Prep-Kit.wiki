@@ -372,7 +372,8 @@ On time(nearly)
 Issue towards the end of the week in detecting collisions.
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
-No, I was able to solve it towards the end of the week.
+
+No, with some efforts, I was able to solve it towards the end of the week.
 
 **What do you plan to accomplish next week?**
 
