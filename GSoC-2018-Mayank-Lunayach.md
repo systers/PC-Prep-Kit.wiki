@@ -306,14 +306,6 @@ On time.
 3. Giving user badges, certificates.
 4. Security enhancements.
 
-
-
-
-
-**How does your progress compare to your project schedule?**
-
-On time(nearly)
-
 **How does your progress compare to your project schedule?**
 
 On time(nearly)
@@ -360,6 +352,32 @@ No issues
 
 1. Completing "Moskito Asaninato" task.
 2. Have some results ready after training ChatBot part.
+3. Starting with LeaderBoard.
+
+**How does your progress compare to your project schedule?**
+
+On time(nearly)
+### Weekly Status Report for Week 10
+
+1. Attended weekly meeting.
+2. As per suggestions, improved and redesigned the certificate component.
+3. Wrote more tests for badge component.
+4. Re-designed Reset password component with the new material design. 
+5. Pushed PR for ChatBot component. (Did some restructuring with the current design as well.)
+6. There was a bug with the current algorithm for detecting collisions. Took a while, but was able to figure it 
+   out and improved it. Then added the net element and added it's functionality.
+
+**What issues or roadblocks have you encountered this week?**
+
+Issue towards the end of the week in detecting collisions.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+No, I was able to solve it towards the end of the week.
+
+**What do you plan to accomplish next week?**
+
+1. Complete Moskito Asasinato.
+2. Experiment on some dataset (like that was suggested in the beginning) in Tensorflow.
 3. Starting with LeaderBoard.
 
 **How does your progress compare to your project schedule?**
