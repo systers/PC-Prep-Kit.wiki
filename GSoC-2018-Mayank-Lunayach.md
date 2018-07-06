@@ -384,3 +384,28 @@ No, with some efforts, I was able to solve it towards the end of the week.
 **How does your progress compare to your project schedule?**
 
 On time(nearly)
+### Weekly Status Report for Week 11
+
+1. Attended weekly meeting.
+2. As per suggestions, completed the game Moskito Asasinato and sent its PR. (added features like, multiple mosquitoes, individual mosquito health, activation of the net over hovering)
+3. Resolved issues with existing PRs and got them merged.
+4. Learnt about LSTM and Seq2Seq models and implemented and trained two open domain chatbots based on neural conservational model paper.
+5. As per slack discussions, started working on Retrieval modal using an NLP framework RASA-NLU. To train and test it, also generated a dataset for the same.
+
+**What issues or roadblocks have you encountered this week?**
+
+Generative models were giving somewhat random results in conversations.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+I then shifted to the retrieval model and things started to go smoothly.
+
+**What do you plan to accomplish next week?**
+
+1. After completing the dataset part, training the bot and integrating with the current system.
+2. Writing backend code for Leaderboard as well as implementing its front end.
+3. Starting with the task of increasing the levels of activities.
+
+**How does your progress compare to your project schedule?**
+
+On time(very much so)
