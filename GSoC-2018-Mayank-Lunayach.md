@@ -409,3 +409,23 @@ I then shifted to the retrieval model and things started to go smoothly.
 **How does your progress compare to your project schedule?**
 
 On time(very much so)
+
+### Weekly Status Report for Week 12
+
+1. Attended weekly meeting.
+2. As per the deadline, completed the LeaderBoard and sent its PR.
+3. Completed increasing multiple levels for 4 activities and sent its PR.
+4. Resumed the ChatBot part and increased its capacity. Also integrated with current Application.
+5. Updated 1:1 meeting document.
+
+
+
+
+**What do you plan to accomplish next week?**
+
+1. Fine tuning the Bot and sending a complete PR.
+2. Resolve issues with current PRs.
+3. Completing the increasing level of remaining activities.
+
+
+On time(very much so)
