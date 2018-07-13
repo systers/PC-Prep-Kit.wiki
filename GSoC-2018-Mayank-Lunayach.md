@@ -425,7 +425,7 @@ On time(very much so)
 
 1. Fine tuning the Bot and sending a complete PR.
 2. Resolve issues with current PRs.
-3. Completing the increasing level of remaining activities.
+3. Completed increasing level of remaining activities.
 
 
 On time(very much so)
