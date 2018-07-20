@@ -430,3 +430,27 @@ On time(very much so)
 **How does your progress compare to your project schedule?**
 
 On time(very much so)
+
+### Weekly Status Report for Week 13
+
+1. Attended weekly meeting.
+2. Made the community doc for getting responses for chatbot dialogues and shared it with the community.
+3. Added new quiz questions in the OddOneOut as discussed in the weekly meeting.
+4. Changed the design and location of LevelNavigation component.
+5. Completed adding multiple levels to the next half of activities and pushed its PR.
+6. Attended the community meeting to give the presentation about the doc.
+7. Prepared the slides for the demo that I'll give for 1st and 2nd phase.
+
+
+
+
+
+**What do you plan to accomplish next week?**
+
+1. Fine tuning the bot with the responses received in the doc.
+2. Address issues with current PR's and have them merged.
+3. Complete good portion of offline caching.
+
+**How does your progress compare to your project schedule?**
+
+On time
