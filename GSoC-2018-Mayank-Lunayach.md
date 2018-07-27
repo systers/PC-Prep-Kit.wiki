@@ -468,7 +468,8 @@ On time
 
 1. Attending weekly meeting.
 2. Solving new issues that were created during the coding period.
-3. Starting with Documentation of ChatBot.
+3. Completing with Documentation of ChatBot.
+4. Completing stretch goals as decided in weekly meeting.
 
 **How does your progress compare to your project schedule?**
 
