@@ -454,3 +454,22 @@ On time(very much so)
 **How does your progress compare to your project schedule?**
 
 On time
+
+### Weekly Status Report for Week 14
+
+1. Changed appearance of level navigation component and LeaderBoard as discussed in the weekly meeting.
+2. Pushed the PR of the upgraded ChatBot.
+3. Completed good portion of Offline Caching.
+4. Addressed comments in all the current PR's.
+
+
+
+**What do you plan to accomplish next week?**
+
+1. Attending weekly meeting.
+2. Solving new issues that were created during the coding period.
+3. Starting with Documentation of ChatBot.
+
+**How does your progress compare to your project schedule?**
+
+On time
