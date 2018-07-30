@@ -1,28 +1,26 @@
-#PC-Prep-Kit: ChatBot
-
-##About
+## About
 
 *PC-Prep-Kit* is a web app that aims to teach **Peace Corps** volunteers Malaria Prevention techniques before they
 go for remote missions. App has many interactive games to ensure that. It was realised that a ChatBot which would answer
 Malaria related queries would be further fulfilling the purpose.
 
-##Bot Domain
+## Bot Domain
 
 Bot would be context specific. In our case it would be *everything related to Malaria*. We may not care about questions
 other than malaria. 
 
 ## Setting up Local Environment
 
-##Requirements
+### Requirements
 
  - Python 2 or 3 (Recommended Python3, as support for 2 would stop eventually)
  - Tensorflow, Version >= 1.7 and < 1.9 (Project uses 1.8)
  - [Rasa Core](http://rasa.com/docs/core/)
  - [Rasa_NLU](http://rasa.com/docs/nlu/)
  
-##Recommended Installation Pathway
+### Recommended Installation Pathway
 
- - Install [Anaconda](https://conda.io/docs/user-guide/install/index.html)
+ - Install [Anaconda](https://conda.io/docs/user-guide/install/index.html).
  - Install Tensorflow
     `conda install tensorflow==1.8`
  - Install Pip
@@ -43,7 +41,7 @@ other than malaria.
     We require this file,`total_word_feature_extractor.dat`. Save it somewhere and make a note of it's path.
     
 
-##Getting Started
+## Getting Started
 
  - Fork [PC-Prep-Kit](https://github.com/systers/PC-Prep-Kit) repository and clone it locally.
  - Go to the directory, */ChatBot/* and copy the above downloaded file, i.e `total_word_feature_extractor.dat` here.
@@ -65,7 +63,57 @@ other than malaria.
  |`make learn`|Starts the Reinforcement Learning mode.|
  |`make server`|Starts serving the API on port 5005.|
   
+ ## Working
+ The framework is based on this research [paper](https://arxiv.org/pdf/1712.05181.pdf).
  
+ Broadly, we have two components.
+ ### Rasa_NLU
+ 
+ A framework to apply Natural Language Processing on the users' dialogues. User can say a particular things in many different ways.
+ We'll end up responding in a same way or taking the same action. Example,
+ 
+ > how do i prevent malaria
+ 
+ > any way of preventing malaria?
+
+So, to find the ***Intent*** of what the user is saying, we are using **Rasa_NLU**. **Intent classification** is not the alone aim here, we also want to extract
+information based on what user is saying. Example
+
+> I am 18 years old.
+
+I should be able to extract **18** from the statement in order to respond to query better. This is called **Entity Extraction**. 
+
+We are not doing this whole thing i.e Intent classification, Entity Extraction etc. in one go! Rather, we have a processing pipeline for that. That is, all this
+things happen step by step. Output of one component becomes the input of other and so on. We are free to choose all the components of our choice.
+All components have been listed in */nlu_model_config.yml*. In simple terms, this act as config file for the command `make train-nlu`.
+
+Current pipeline is like this,
+```yaml
+language: "en"
+
+pipeline:
+- name: "nlp_mitie"
+  model: "total_word_feature_extractor.dat"
+- name: "tokenizer_mitie"
+- name: "ner_mitie"
+- name: "ner_synonyms"
+- name: "intent_entity_featurizer_regex"
+- name: "intent_featurizer_count_vectors"
+- name: "intent_classifier_tensorflow_embedding"
+```
+For entity extraction, out of options from MITIE, crfsuite, spaCy and duckling. MNITIE worked best for our case. It performed well in extracting intent from
+dialogues that were not used for training.
+
+For intent classification, Tensorflow embedding performed very well. Other alternatives like spaCy were giving classification accuracy of 80% or below even 
+for the exact training examples. This was not the case with Tensorflow embeeding. 
+
+Also, MITIE may be used for intent classification. But training becomes very slow while using it.
+
+Other options may also be tried. They are listed [here](https://rasa.com/docs/nlu/pipeline/).
+
+
+
+
  
  
  
