@@ -110,7 +110,9 @@ Also, MITIE may be used for intent classification. But training becomes very slo
 
 Other options may also be tried. They are listed [here](https://rasa.com/docs/nlu/pipeline/).
 
+### Rasa_Core
 
+In progress.
 
 
  
