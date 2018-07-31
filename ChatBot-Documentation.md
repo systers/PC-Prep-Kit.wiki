@@ -137,7 +137,6 @@ Example, one of the story blocks:
 Here, *medicines*, *Female*, *affirm*, *safeMedicine* were **intents**.
 
 *utter_ask_gender*, *utter_ask_pregnant*, *utter_ask_age*, *action_suggest_pregnant* were **actions**, and
-
 *age* was a **slot**
 
 **Training the Model:** The model can be trained in two ways. Either by using the default parameters that come ready with the Rasa or defining your own custom 
@@ -160,7 +159,37 @@ Non-trainable params: 0
 ________________________
 ```
 
+You may go ahead and learn more about these [layers](https://keras.io/layers/core/).
 
+**Defining custom actions:** In a complex application, we will not have only straight forward question-answering. Rather, we may sometimes need to respond
+ to the user based on the conversation history.  Example this sequence,
+ 
+ > **User: Suggest me medicines to prevent malaria**\
+   Bot: May I know your gender please?\
+   **User: female**\
+   Bot: Are you Pregnant? Please answer in yes or no\
+   **User: yes**\
+   Bot: May I know your age please
+
+ As you may see, what the bot asks the user is very much dependent on how the user is responding. In this case, **pregnant**. Rasa allows us to take care of
+ these cases using Python functions. Example of one such function,
+ 
+ ```python 
+ class ActionSuggestPregnant(Action):
+     @classmethod
+     def name(self):
+         return 'action_suggest_pregnant'
+ 
+     @classmethod
+     def run(self, dispatcher, tracker, domain):
+         medicines = ['Chloroquine', 'Doxycycline', 'Mefloquine']
+         age = int(tracker.get_slot("age"))
+         if age < 8:
+             medicines.remove("Doxycycline")
+         dispatcher.utter_message("You can take these medicines:\n" + ' '.join(medicines))
+         return []
+ ```
+Here, we are simply suggesting a medicine based on the user's age.
 
 
 
