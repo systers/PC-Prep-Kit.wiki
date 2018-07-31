@@ -189,7 +189,16 @@ You may go ahead and learn more about these [layers](https://keras.io/layers/cor
          dispatcher.utter_message("You can take these medicines:\n" + ' '.join(medicines))
          return []
  ```
-Here, we are simply suggesting a medicine based on the user's age.
+Here, we are simply suggesting a medicine based on the user's age. This function may look intimidating at the first look. Lets try to break it into components:
+ - **Action:** It is Python class that comes with Rasa_Core and we had imported it using ``from rasa_core.actions import Action``. 
+ This dictates the next action that the bot will take.
+ - **Name:** It is a unique identifier of this action. We call the action method using this name, while defining our stories in **stories.md**. 
+ - **Run:** It executes the actual effect of an action.
+ - **Tracker:** As the name suggests, it keeps the track of the conversion state. It is who which detects a new message.
+ - **Dispatcher** allows us to send the message back to the user. In our case, we had sent *"You can take these medicines...."* message.
+ 
+ More detailed documentation about how everything fits, can be found [here](https://core.rasa.com/plumbing.html).
+
 
 
 
