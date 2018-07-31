@@ -112,7 +112,56 @@ Other options may also be tried. They are listed [here](https://rasa.com/docs/nl
 
 ### Rasa_Core
 
-In progress.
+After we extract the entity and classify the intent, bot shall decide what action it has to take or simply what responses it has to give. For this, we need to
+train the dialogue model. But do we need to add actual dialogues and responses to train it? Actually, No. We do this by writing compactly written dialogue set also called, stories. They are located
+in */data/stories.md*. They are written in the markdown file in the following manner,
+
+- Each intent follows the symbol **&ast;** and we just need to write the name of the intent.
+- What actions that are needed to be taken are written in an unordered list each followed preceded by symbol **-**
+- It can be then followed by either an **intent** or an **action**.
+
+Example, one of the story blocks:
+```markdown
+## Some Story Name
+* medicines
+    - utter_ask_gender
+* Female
+    - utter_ask_pregnant
+* affirm
+    - utter_ask_age
+* safeMedicine{"age": "18"}
+    - slot{"age": "18"}
+    - action_suggest_pregnant
+```
+
+Here, *medicines*, *Female*, *affirm*, *safeMedicine* were **intents**.
+
+*utter_ask_gender*, *utter_ask_pregnant*, *utter_ask_age*, *action_suggest_pregnant* were **actions**, and
+
+*age* was a **slot**
+
+**Training the Model:** The model can be trained in two ways. Either by using the default parameters that come ready with the Rasa or defining your own custom 
+model. We have defined a custom *Keras* model in */bot.py/*. Currently it has the following structure.
+
+```yaml 
+Layer (type)                 Output Shape              Param #   
+=================================================================
+masking_1 (Masking)          (None, 5, 44)             0         
+_________________________________________________________________
+lstm_1 (LSTM)                (None, 32)                9856      
+_________________________________________________________________
+dense_1 (Dense)              (None, 22)                726       
+_________________________________________________________________
+activation_1 (Activation)    (None, 22)                0         
+=================================================================
+Total params: 10,582
+Trainable params: 10,582
+Non-trainable params: 0
+________________________
+```
+
+
+
 
 
  
