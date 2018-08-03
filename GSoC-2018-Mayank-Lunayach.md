@@ -474,3 +474,25 @@ On time
 **How does your progress compare to your project schedule?**
 
 On time
+
+### Weekly Status Report for Week 15
+
+1. Completed an extensive documentation for the ChatBot.
+2. Completed Offline Caching and sent its PR.
+3. Enabled transaction rollback in case of failure.
+4. Solved the issued raised by May.
+5. Created the Disclaimer page.
+6. Enhanced the dos and donts activity.  
+
+
+
+**What do you plan to accomplish next week?**
+
+1. Have a good documentation for the rest of the app as well.
+2. Refactoring node code with good design patterns. 
+3. Addressing any issues with the current PRs.
+4. Attended the weekly meeting.
+
+**How does your progress compare to your project schedule?**
+
+On time
