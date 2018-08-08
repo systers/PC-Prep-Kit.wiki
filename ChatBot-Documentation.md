@@ -196,7 +196,11 @@ Here, we are simply suggesting a medicine based on the user's age. This function
  - **Run:** It executes the actual effect of an action.
  - **Tracker:** As the name suggests, it keeps the track of the conversion state. It is who which detects a new message.
  - **Dispatcher** allows us to send the message back to the user. In our case, we had sent *"You can take these medicines...."* message.
- 
+
+
+ A broad view of how everything works,
+![blank diagram](https://user-images.githubusercontent.com/21227893/43851583-b24ff516-9b58-11e8-9e6d-8c2c53eeb4a7.png)
+
  More detailed documentation about how everything fits, can be found [here](https://core.rasa.com/plumbing.html).
 
 
