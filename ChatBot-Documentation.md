@@ -13,7 +13,7 @@ other than malaria.
 
 ### Requirements
 
- - Python 2 or 3 (Recommended Python3, as support for 2 would stop eventually)
+ - Python 2 or 3 (Recommended Python3, as support for 2 would stop eventually. Also, the Project currently uses **Python 3**)
  - Tensorflow, Version >= 1.7 and < 1.9 (Project uses 1.8)
  - [Rasa Core](http://rasa.com/docs/core/)
  - [Rasa_NLU](http://rasa.com/docs/nlu/)
@@ -56,12 +56,13 @@ other than malaria.
  | Command | Description |
  | ------- | ------------|
  | `make run`   | Launches bot in the terminal. Only text *Input/Output* supported.       |
- |`make train-nlu`| Trains the NLP model using the backend installed above. Uses dialogues stored in *data/nlu_data/* directory.|
+ |`make train-nlu`| Trains the NLP model using the backend installed above. Uses dialogues stored in *data/nlu_data/* directory. You can tweak the existing processing pipeline in *nlu_model_config.yml*.|
  |`make train-dialogue`|Trains the Dialogue model using custom functions created in */bot.py/*|
   |`make train-dialogue-default`|Trains the Dialogue model using the default configuration.|
  |`make describe`|Exports the current design to the */graph.png* to help visualise the current design.| 
- |`make learn`|Starts the Reinforcement Learning mode.|
- |`make server`|Starts serving the API on port 5005.|
+ |`make learn`|Starts the Reinforcement Learning mode. You can tweak the current training structure in the file, *bot.py*.|
+ |`make server`|Starts serving the API on port 5005. To change the port number, add the flag **p** followed by desired port number under the *make server* command in Makefile|
+
   
  ## Working
  The framework is based on this research [paper](https://arxiv.org/pdf/1712.05181.pdf).
