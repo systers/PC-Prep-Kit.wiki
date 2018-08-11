@@ -61,7 +61,7 @@ other than malaria.
   |`make train-dialogue-default`|Trains the Dialogue model using the default configuration.|
  |`make describe`|Exports the current design to the */graph.png* to help visualise the current design.| 
  |`make learn`|Starts the Reinforcement Learning mode. You can tweak the current training structure in the file, *bot.py*.|
- |`make server`|Starts serving the API on port 5005. To change the port number, add the flag **p** followed by desired port number under the *make server* command in Makefile|
+ |`make server`|Starts serving the API on port 5005. To change the port number, add the flag **p** followed by desired port number under the *make server* command in Makefile.|
 
   
  ## Working
