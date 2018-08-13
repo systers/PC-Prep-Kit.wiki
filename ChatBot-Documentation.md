@@ -13,21 +13,25 @@ other than malaria.
 
 ### Requirements
 
- - Python 2 or 3 (Recommended Python3, as support for 2 would stop eventually. Also, the Project currently uses **Python 3**)
- - Tensorflow, Version >= 1.7 and < 1.9 (Project uses 1.8)
+ - Python 3 
+ - Tensorflow 1.8
  - [Rasa Core](http://rasa.com/docs/core/)
  - [Rasa_NLU](http://rasa.com/docs/nlu/)
  
 ### Recommended Installation Pathway
 
  - Install [Anaconda](https://conda.io/docs/user-guide/install/index.html).
- - Install Tensorflow
+ - Install Tensorflow. The ML backend to train our models.
+ 
     `conda install tensorflow==1.8`
- - Install Pip
+ - Install Pip. Package manager to manage Python libraries.
+ 
     `conda install pip`
- - Install Rasa_Core
+ - Install Rasa_Core. The framework to build our dialogue model.
+ 
     `pip install rasa_core`
- - Install Rasa_NLU
+ - Install Rasa_NLU. The NLP backend used for Rasa_Core.
+ 
     `pip install rasa_nlu`
  - Install Tensorflow Embedding layer for intent classification.
  
@@ -86,7 +90,7 @@ I should be able to extract **18** from the statement in order to respond to que
 
 We are not doing this whole thing i.e Intent classification, Entity Extraction etc. in one go! Rather, we have a processing pipeline for that. That is, all these
 things happen step by step. The output of one component becomes the input of other and so on. We are free to choose all the components of our choice.
-All components have been listed in */nlu_model_config.yml*. In simple terms, this act as the config file for the command `make train-nlu`.
+All components have been listed in */nlu_model_config.yml*. In simple terms, this acts as the config file for the command `make train-nlu`.
 
 Current pipeline is like this,
 ```yaml
@@ -114,8 +118,11 @@ Other options may also be tried. They are listed [here](https://rasa.com/docs/nl
 ### Rasa_Core
 
 After we extract the entity and classify the intent, bot shall decide what action it has to take or simply what responses it has to give. For this, we need to
-train the dialogue model. But do we need to add actual dialogues and responses to train it? Actually, No. We do this by writing compactly written dialogue set also called, stories. They are located
-in */data/stories.md*. They are written in the markdown file in the following manner,
+train the dialogue model. 
+
+*But how do we add actual dialogues and responses to train the model?* 
+
+We do this by writing compactly written dialogue set also called, stories. They are located in */data/stories.md*. They are written in the markdown file in the following manner,
 
 - Each intent follows the symbol **&ast;** and we just need to write the name of the intent.
 - What actions that are needed to be taken are written in an unordered list each followed preceded by symbol **-**
@@ -172,8 +179,8 @@ You may go ahead and learn more about these [layers](https://keras.io/layers/cor
    **User: yes**\
    Bot: May I know your age please
 
- As you may see, what the bot asks the user is very much dependent on how the user is responding. In this case, **pregnant**. Rasa allows us to take care of
- these cases using Python functions. Example of one such function,
+ As you may see, what the bot asks the user is very much dependent on how the user is responding. In this case, **pregnant**. In our bot, we take care of
+ these cases using Python functions. These functions uses **Action** class and are written in *bot.py* file. Example of one such function,
  
  ```python 
  class ActionSuggestPregnant(Action):
